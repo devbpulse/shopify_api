@@ -9,3 +9,5 @@ pkg
 *.gem
 .idea
 .dev/
+config.bat
+node_modules
