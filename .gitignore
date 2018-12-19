@@ -11,3 +11,5 @@ pkg
 .dev/
 .bundle/
 vendor/
+config.bat
+node_modules
